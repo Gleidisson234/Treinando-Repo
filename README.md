@@ -1,2 +1,0 @@
-# Treinando-Repo
-Primeiro repositorio
